@@ -51,6 +51,9 @@ importers:
       alchemy:
         specifier: 'catalog:'
         version: 0.90.1(@cloudflare/vite-plugin@1.31.0(vite@7.3.1(@types/node@25.5.0)(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1)))(vite@7.3.1(@types/node@25.5.0)(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1))
+      counter:
+        specifier: workspace:*
+        version: link:../counter
 
   apps/counter:
     dependencies:

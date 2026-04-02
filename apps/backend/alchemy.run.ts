@@ -1,4 +1,5 @@
 import alchemy from "alchemy";
+import {client} from "counter/alchemy"
 import { D1Database, Worker } from "alchemy/cloudflare";
 import path from "node:path";
 
@@ -10,6 +11,7 @@ export const backend = await Worker("worker", {
   entrypoint: path.join(import.meta.dirname, "src", "index.ts"),
   bindings: {
     db,
+    COUNTER: client,
     API_KEY: alchemy.secret.env.API_KEY,
     key: "value",
   },

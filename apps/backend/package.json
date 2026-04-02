@@ -13,6 +13,7 @@
     "./alchemy": "./alchemy.run.ts"
   },
   "dependencies": {
+    "counter": "workspace:*",
     "alchemy": "catalog:"
   }
 }
