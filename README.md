@@ -1,9 +1,9 @@
 # REPRODUCTION
 
-The race condition occurs when a durable object is bound to another worker. In it's current state, the monorepo will cause an error because the DO is bound to the backend worker.
+The race condition occurs when a durable object is bound to another worker. In its current state, the monorepo will cause an error because the DO is bound to the backend worker.
 
 
-To reproduce the error, run `turbo dev` repeatedly (usually <5x) until a race condition causes frontend to fail with the following warning:
+To reproduce the error, run `turbo dev` repeatedly (usually <5x) until a race condition causes frontend to repeately emit `WARN`s :
 ```zsh
 WARN Resource 'backend/my-username/worker' is not in a stable state after 1257ms, be sure to check if
  your input props are deterministic: {
@@ -58,3 +58,5 @@ and
 ```ts
     COUNTER: client,
 ```
+
+I am not sure if this is related but the Cloudflare team is currently refactoring the Dev Registry. https://github.com/cloudflare/workers-sdk/pull/12600. Before migrating to alchemy, we ran into several issues with bindng to DOs during local dev such as https://github.com/cloudflare/workers-sdk/issues/11944.
