@@ -12,6 +12,7 @@
     "./alchemy": "./alchemy.run.ts"
   },
   "dependencies": {
+    "@types/node": "catalog:",
     "alchemy": "catalog:"
   }
 }

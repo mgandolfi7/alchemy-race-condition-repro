@@ -1,0 +1,21 @@
+{
+  "name": "counter",
+  "private": true,
+  "type": "module",
+  "module": "./lib/src/index.js",
+  "scripts": {
+    "dev": "alchemy dev --adopt --app counter",
+    "deploy": "alchemy deploy --adopt --app counter",
+    "destroy": "alchemy destroy --app counter",
+    "check": "tsc --noEmit"
+  },
+  "exports": {
+    "./alchemy": "./alchemy.run.ts"
+  },
+  "dependencies": {
+    "alchemy": "catalog:"
+  },
+  "devDependencies": {
+      "@cloudflare/workers-types": "catalog:"
+  }
+}

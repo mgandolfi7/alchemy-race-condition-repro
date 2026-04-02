@@ -12,6 +12,9 @@ catalogs:
     '@cloudflare/workers-types':
       specifier: ^4.20250805.0
       version: 4.20260402.1
+    '@types/node':
+      specifier: ^25.5.0
+      version: 25.5.0
     alchemy:
       specifier: ^0.90.1
       version: 0.90.1
@@ -29,22 +32,35 @@ importers:
     devDependencies:
       alchemy:
         specifier: 'catalog:'
-        version: 0.90.1(@cloudflare/vite-plugin@1.31.0(vite@7.3.1(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1)))(vite@7.3.1(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1))
+        version: 0.90.1(@cloudflare/vite-plugin@1.31.0(vite@7.3.1(@types/node@25.5.0)(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1)))(vite@7.3.1(@types/node@25.5.0)(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1))
       turbo:
         specifier: ^2.5.6
         version: 2.9.3
 
   apps/analytics:
     dependencies:
+      '@types/node':
+        specifier: 'catalog:'
+        version: 25.5.0
       alchemy:
         specifier: 'catalog:'
-        version: 0.90.1(@cloudflare/vite-plugin@1.31.0(vite@7.3.1(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1)))(vite@7.3.1(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1))
+        version: 0.90.1(@cloudflare/vite-plugin@1.31.0(vite@7.3.1(@types/node@25.5.0)(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1)))(vite@7.3.1(@types/node@25.5.0)(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1))
 
   apps/backend:
     dependencies:
       alchemy:
         specifier: 'catalog:'
-        version: 0.90.1(@cloudflare/vite-plugin@1.31.0(vite@7.3.1(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1)))(vite@7.3.1(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1))
+        version: 0.90.1(@cloudflare/vite-plugin@1.31.0(vite@7.3.1(@types/node@25.5.0)(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1)))(vite@7.3.1(@types/node@25.5.0)(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1))
+
+  apps/counter:
+    dependencies:
+      alchemy:
+        specifier: 'catalog:'
+        version: 0.90.1(@cloudflare/vite-plugin@1.31.0(vite@7.3.1(@types/node@25.5.0)(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1)))(vite@7.3.1(@types/node@25.5.0)(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1))
+    devDependencies:
+      '@cloudflare/workers-types':
+        specifier: 'catalog:'
+        version: 4.20260402.1
 
   apps/frontend:
     dependencies:
@@ -57,7 +73,7 @@ importers:
     devDependencies:
       '@cloudflare/vite-plugin':
         specifier: 'catalog:'
-        version: 1.31.0(vite@7.3.1(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1))
+        version: 1.31.0(vite@7.3.1(@types/node@25.5.0)(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1))
       '@cloudflare/workers-types':
         specifier: 'catalog:'
         version: 4.20260402.1
@@ -72,10 +88,10 @@ importers:
         version: 19.2.3(@types/react@19.2.14)
       '@vitejs/plugin-react':
         specifier: ^4.4.1
-        version: 4.7.0(vite@7.3.1(yaml@2.8.3))
+        version: 4.7.0(vite@7.3.1(@types/node@25.5.0)(yaml@2.8.3))
       alchemy:
         specifier: 'catalog:'
-        version: 0.90.1(@cloudflare/vite-plugin@1.31.0(vite@7.3.1(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1)))(vite@7.3.1(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1))
+        version: 0.90.1(@cloudflare/vite-plugin@1.31.0(vite@7.3.1(@types/node@25.5.0)(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1)))(vite@7.3.1(@types/node@25.5.0)(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1))
       analytics:
         specifier: workspace:*
         version: link:../analytics
@@ -105,7 +121,7 @@ importers:
         version: 8.58.0(eslint@9.39.4)(typescript@5.9.3)
       vite:
         specifier: 'catalog:'
-        version: 7.3.1(yaml@2.8.3)
+        version: 7.3.1(@types/node@25.5.0)(yaml@2.8.3)
 
 packages:
 
@@ -1554,6 +1570,9 @@ packages:
   '@types/json-schema@7.0.15':
     resolution: {integrity: sha512-5+fP8P8MFNC+AyZCDxrB2pkZFPGzqQWUzpSeuuVLvm8VMcorNYavBqoFcxK8bQz4Qsbn4oUEEem4wDLfcysGHA==}
 
+  '@types/node@25.5.0':
+    resolution: {integrity: sha512-jp2P3tQMSxWugkCUKLRPVUpGaL5MVFwF8RDuSRztfwgN1wmqJeMSbKlnEtQqU8UrhTmzEmZdu2I6v2dpp7XIxw==}
+
   '@types/react-dom@19.2.3':
     resolution: {integrity: sha512-jp2L/eY6fn+KgVVQAOqYItbF0VY/YApe5Mz2F0aykSO8gx31bYCZyvSeYxCHKvzHG5eZjc+zyaS5BrBWya2+kQ==}
     peerDependencies:
@@ -2555,6 +2574,9 @@ packages:
   ufo@1.6.3:
     resolution: {integrity: sha512-yDJTmhydvl5lJzBmy/hyOAA0d+aqCBuwl818haVdYCRrWV84o7YyeVm4QlVHStqNrrJSTb6jKuFAVqAFsr+K3Q==}
 
+  undici-types@7.18.2:
+    resolution: {integrity: sha512-AsuCzffGHJybSaRrmr5eHr81mwJU3kjw6M+uprWvCXiNeN9SOGwQ3Jn8jb8m3Z6izVgknn1R0FTCEAP2QrLY/w==}
+
   undici@7.18.2:
     resolution: {integrity: sha512-y+8YjDFzWdQlSE9N5nzKMT3g4a5UBX1HKowfdXh0uvAnTaqqwqB92Jt4UXBAeKekDs5IaDKyJFR4X1gYVCgXcw==}
     engines: {node: '>=20.18.1'}
@@ -3204,12 +3226,12 @@ snapshots:
     optionalDependencies:
       workerd: 1.20260401.1
 
-  '@cloudflare/vite-plugin@1.31.0(vite@7.3.1(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1))':
+  '@cloudflare/vite-plugin@1.31.0(vite@7.3.1(@types/node@25.5.0)(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1))':
     dependencies:
       '@cloudflare/unenv-preset': 2.16.0(unenv@2.0.0-rc.24)(workerd@1.20260401.1)
       miniflare: 4.20260401.0
       unenv: 2.0.0-rc.24
-      vite: 7.3.1(yaml@2.8.3)
+      vite: 7.3.1(@types/node@25.5.0)(yaml@2.8.3)
       wrangler: 4.80.0(@cloudflare/workers-types@4.20260402.1)
       ws: 8.18.0
     transitivePeerDependencies:
@@ -4160,6 +4182,10 @@ snapshots:
 
   '@types/json-schema@7.0.15': {}
 
+  '@types/node@25.5.0':
+    dependencies:
+      undici-types: 7.18.2
+
   '@types/react-dom@19.2.3(@types/react@19.2.14)':
     dependencies:
       '@types/react': 19.2.14
@@ -4259,7 +4285,7 @@ snapshots:
       '@typescript-eslint/types': 8.58.0
       eslint-visitor-keys: 5.0.1
 
-  '@vitejs/plugin-react@4.7.0(vite@7.3.1(yaml@2.8.3))':
+  '@vitejs/plugin-react@4.7.0(vite@7.3.1(@types/node@25.5.0)(yaml@2.8.3))':
     dependencies:
       '@babel/core': 7.29.0
       '@babel/plugin-transform-react-jsx-self': 7.27.1(@babel/core@7.29.0)
@@ -4267,7 +4293,7 @@ snapshots:
       '@rolldown/pluginutils': 1.0.0-beta.27
       '@types/babel__core': 7.20.5
       react-refresh: 0.17.0
-      vite: 7.3.1(yaml@2.8.3)
+      vite: 7.3.1(@types/node@25.5.0)(yaml@2.8.3)
     transitivePeerDependencies:
       - supports-color
 
@@ -4284,7 +4310,7 @@ snapshots:
       json-schema-traverse: 0.4.1
       uri-js: 4.4.1
 
-  alchemy@0.90.1(@cloudflare/vite-plugin@1.31.0(vite@7.3.1(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1)))(vite@7.3.1(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1)):
+  alchemy@0.90.1(@cloudflare/vite-plugin@1.31.0(vite@7.3.1(@types/node@25.5.0)(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1)))(vite@7.3.1(@types/node@25.5.0)(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1)):
     dependencies:
       '@aws-sdk/credential-providers': 3.1023.0
       '@cloudflare/unenv-preset': 2.7.7(unenv@2.0.0-rc.21)(workerd@1.20260401.1)
@@ -4317,8 +4343,8 @@ snapshots:
       ws: 8.20.0
       yaml: 2.8.3
     optionalDependencies:
-      '@cloudflare/vite-plugin': 1.31.0(vite@7.3.1(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1))
-      vite: 7.3.1(yaml@2.8.3)
+      '@cloudflare/vite-plugin': 1.31.0(vite@7.3.1(@types/node@25.5.0)(yaml@2.8.3))(workerd@1.20260401.1)(wrangler@4.80.0(@cloudflare/workers-types@4.20260402.1))
+      vite: 7.3.1(@types/node@25.5.0)(yaml@2.8.3)
     transitivePeerDependencies:
       - '@aws-sdk/client-rds-data'
       - '@electric-sql/pglite'
@@ -5176,6 +5202,8 @@ snapshots:
 
   ufo@1.6.3: {}
 
+  undici-types@7.18.2: {}
+
   undici@7.18.2: {}
 
   undici@7.24.4: {}
@@ -5208,7 +5236,7 @@ snapshots:
 
   util-deprecate@1.0.2: {}
 
-  vite@7.3.1(yaml@2.8.3):
+  vite@7.3.1(@types/node@25.5.0)(yaml@2.8.3):
     dependencies:
       esbuild: 0.27.7
       fdir: 6.5.0(picomatch@4.0.4)
@@ -5217,6 +5245,7 @@ snapshots:
       rollup: 4.60.1
       tinyglobby: 0.2.15
     optionalDependencies:
+      '@types/node': 25.5.0
       fsevents: 2.3.3
       yaml: 2.8.3
 
